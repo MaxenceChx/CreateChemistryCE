@@ -32,9 +32,7 @@ import net.neoforged.neoforge.event.server.ServerStartingEvent;
 @Mod(MainClass.MOD_ID)
 public class MainClass
 {
-    // Define mod id in a common place for everything to reference
     public static final String MOD_ID = "createchemistry";
-    // Directly reference a slf4j logger
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public static final CreateRegistrate REGISTRATE = CreateRegistrate.create(MainClass.MOD_ID)
