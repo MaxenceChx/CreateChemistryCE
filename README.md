@@ -1,6 +1,6 @@
 # ⚗️ Create Chemistry - Community Edition
 
-**Unofficial community-maintained fork** of the original *Create Chemistry* mod created by Arthur.  
+**Unofficial community-maintained fork** of the original [*Create Chemistry*](https://github.com/arthuulol/CreateChemistry) mod created by [Arthur](https://github.com/arthuulol).  
 This version updates the mod for newer releases of Create, maintains long-term compatibility, and introduces new planned features.
 
 ---
