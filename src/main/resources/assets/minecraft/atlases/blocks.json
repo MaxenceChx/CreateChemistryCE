@@ -1,0 +1,56 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/sulfuric_acid_still"
+    },
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/sulfuric_acid_flow"
+    },
+
+
+
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/nitric_acid_still"
+    },
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/nitric_acid_flow"
+    },
+
+
+
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/yeasted_water_still"
+    },
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/yeasted_water_flow"
+    },
+
+
+
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/ethanol_still"
+    },
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/ethanol_flow"
+    },
+
+
+
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/beer_still"
+    },
+    {
+      "type": "single",
+      "resource": "createchemistry:fluid/beer_flow"
+    }
+  ]
+}
